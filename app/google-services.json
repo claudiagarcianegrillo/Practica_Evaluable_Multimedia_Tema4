@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1060232814646",
+    "project_id": "lumiskin-16df5",
+    "storage_bucket": "lumiskin-16df5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060232814646:android:2d8763f1dea4856a6a3897",
+        "android_client_info": {
+          "package_name": "com.example.practicaevaluablemultimedia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVXF4cH7cAjaJV0rVqfW1H1A-scUUyFMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1060232814646:android:64948c91d5898a1d6a3897",
+        "android_client_info": {
+          "package_name": "com.example.practicaevaluabletema3claudia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVXF4cH7cAjaJV0rVqfW1H1A-scUUyFMM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

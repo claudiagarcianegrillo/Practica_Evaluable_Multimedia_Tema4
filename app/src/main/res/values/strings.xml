@@ -1,0 +1,27 @@
+<resources>
+    <!-- Nombre de la app -->
+    <string name="app_name">PracticaEvaluableMultimedia</string>
+
+    <!-- Para el activity del login -->
+    <string name="nombre_app_login">LumiSkin</string>
+    <string name="subtitulo_login">Inicia sesión o crea tu cuenta</string>
+    <string name="usuario">Correo electrónico</string>
+    <string name="password">Contraseña</string>
+    <string name="boton_validar">Validar</string>
+    <string name="boton_registro">Registrarse</string>
+    <string name="recuperar_password">¿Olvidaste tu contraseña? Restaurar</string>
+    <string name="mensaje_error">Usuario o contraseña incorrectos</string>
+
+    <!-- Para el activity de maquillaje -->
+    <string name="titulo_dialogo_alta">Añadir maquillaje</string>
+    <string name="titulo_dialogo_edicion">Editar maquillaje</string>
+    <string name="titulo_dialogo_eliminar">Eliminar maquillaje</string>
+    <string name="hint_nombre_maquillaje">Nombre</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="eliminar">Eliminar</string>
+    <string name="campos_vacios">Rellena el nombre</string>
+    <string name="btn_anadir">Añadir maquillaje</string>
+    <string name="mensaje_eliminar">Seguro que quieres eliminar %1$s?</string>
+    <string name="btn_volver">Desconectarse</string>
+</resources>
