@@ -6,11 +6,15 @@ import android.os.Bundle
 import androidx.fragment.app.DialogFragment
 import com.example.practicaevaluablemultimedia.R
 
+//Dialogo de confirmación para eliminar un elemento, en este caso, un producto de maquillaje
 class DialogoEliminar : DialogFragment() {
 
+    //Listener que se ejecuta cuando el usuario confirma la
+    //opción de borrado para saber que hacer si se confirma este
     var alConfirmar: (() -> Unit)? = null
 
     companion object {
+        //Crea una nueva instancia del diálogo recibiendo el nombre del elemento a eliminar
         fun nuevo(nombre: String): DialogoEliminar {
             return DialogoEliminar().apply {
                 arguments = Bundle().apply {
@@ -20,6 +24,7 @@ class DialogoEliminar : DialogFragment() {
         }
     }
 
+    //Construye el AlertDialog de confirmación con los datos recibidos en arguments
     override fun onCreateDialog(savedInstanceState: Bundle?): Dialog {
         val nombre = arguments?.getString("nombre").orEmpty()
 
